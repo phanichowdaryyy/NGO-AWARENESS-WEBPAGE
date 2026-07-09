@@ -1,0 +1,1555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Projects | InAmigos Foundation</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#0B0909;
+color:white;
+overflow-x:hidden;
+}
+
+/*========================
+NAVBAR
+=========================*/
+
+header{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+z-index:999;
+background:rgba(11,9,9,.55);
+backdrop-filter:blur(15px);
+border-bottom:1px solid rgba(255,255,255,.08);
+transition:.4s;
+}
+
+.logo{
+font-size:30px;
+font-weight:800;
+color:#B5B9F0;
+text-decoration:none;
+letter-spacing:1px;
+}
+
+.logo span{
+color:#408175;
+}
+
+nav a{
+text-decoration:none;
+color:#fff;
+margin-left:30px;
+font-weight:500;
+transition:.35s;
+position:relative;
+}
+
+nav a:hover{
+color:#B5B9F0;
+}
+
+nav a::after{
+content:'';
+position:absolute;
+bottom:-6px;
+left:0;
+width:0%;
+height:2px;
+background:#408175;
+transition:.35s;
+}
+
+nav a:hover::after{
+width:100%;
+}
+
+/*========================
+HERO
+=========================*/
+
+.hero{
+
+height:100vh;
+background:
+
+linear-gradient(
+rgba(11,9,9,.72),
+rgba(11,9,9,.82)
+),
+
+url("https://inamigosfoundation.org.in/public/storage/post/1738237826.jpg");
+
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:20px;
+
+position:relative;
+
+}
+
+.hero::before{
+
+content:'';
+
+position:absolute;
+
+width:100%;
+height:100%;
+
+background:
+
+radial-gradient(circle at top right,
+rgba(181,185,240,.08),
+transparent 40%),
+
+radial-gradient(circle at bottom left,
+rgba(64,129,117,.16),
+transparent 35%);
+
+}
+
+.hero-content{
+
+position:relative;
+z-index:2;
+max-width:950px;
+
+animation:fadeUp 1.3s ease;
+
+}
+
+.hero-content h4{
+
+font-size:18px;
+font-weight:500;
+letter-spacing:4px;
+text-transform:uppercase;
+color:#B5B9F0;
+margin-bottom:18px;
+
+}
+
+.hero-content h1{
+
+font-size:70px;
+line-height:1.1;
+font-weight:800;
+
+margin-bottom:20px;
+
+}
+
+.hero-content h1 span{
+
+color:#408175;
+
+}
+
+.hero-content p{
+
+font-size:18px;
+line-height:32px;
+
+color:#ddd;
+
+max-width:850px;
+
+margin:auto;
+
+}
+
+/*========================
+BUTTONS
+=========================*/
+
+.hero-buttons{
+
+margin-top:45px;
+
+display:flex;
+
+justify-content:center;
+
+gap:20px;
+
+flex-wrap:wrap;
+
+}
+
+.btn{
+
+padding:16px 34px;
+
+border-radius:50px;
+
+text-decoration:none;
+
+font-weight:600;
+
+transition:.4s;
+
+}
+
+.btn-primary{
+
+background:#408175;
+color:#fff;
+
+box-shadow:0 15px 40px rgba(64,129,117,.4);
+
+}
+
+.btn-primary:hover{
+
+transform:translateY(-6px);
+
+background:#2E4540;
+
+}
+
+.btn-outline{
+
+border:2px solid #B5B9F0;
+color:#B5B9F0;
+
+}
+
+.btn-outline:hover{
+
+background:#B5B9F0;
+color:#0B0909;
+
+}
+
+/*========================
+SCROLL ICON
+=========================*/
+
+.scroll-down{
+
+position:absolute;
+
+bottom:30px;
+left:50%;
+
+transform:translateX(-50%);
+
+font-size:28px;
+
+color:#B5B9F0;
+
+animation:float 2s infinite;
+
+}
+
+/*========================
+ANIMATIONS
+=========================*/
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:translateY(70px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+@keyframes float{
+
+0%{
+transform:translate(-50%,0);
+}
+
+50%{
+transform:translate(-50%,12px);
+}
+
+100%{
+transform:translate(-50%,0);
+}
+
+}
+
+/*========================
+SECTION DEFAULT
+=========================*/
+
+section{
+
+padding:110px 8%;
+
+}
+
+.section-title{
+
+text-align:center;
+
+font-size:48px;
+
+font-weight:800;
+
+margin-bottom:15px;
+
+}
+
+.section-title span{
+
+color:#408175;
+
+}
+
+.section-subtitle{
+
+max-width:800px;
+
+margin:auto;
+
+text-align:center;
+
+color:#cfcfcf;
+
+line-height:30px;
+
+margin-bottom:70px;
+
+}
+/*=========================================
+FEATURED PROJECTS
+=========================================*/
+
+.projects-section{
+background:#111010;
+position:relative;
+overflow:hidden;
+}
+
+.projects-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(330px,1fr));
+gap:35px;
+}
+
+.project-card{
+
+background:linear-gradient(145deg,#1a1a1a,#111);
+
+border:1px solid rgba(181,185,240,.08);
+
+border-radius:22px;
+
+overflow:hidden;
+
+transition:.45s;
+
+position:relative;
+
+box-shadow:0 20px 40px rgba(0,0,0,.25);
+
+}
+
+.project-card:hover{
+
+transform:translateY(-12px);
+
+border-color:#408175;
+
+box-shadow:0 30px 60px rgba(64,129,117,.25);
+
+}
+
+.project-image{
+
+height:240px;
+
+overflow:hidden;
+
+position:relative;
+
+}
+
+.project-image img{
+
+width:100%;
+
+height:100%;
+
+object-fit:cover;
+
+transition:.6s;
+
+}
+
+.project-card:hover img{
+
+transform:scale(1.12);
+
+}
+
+.project-badge{
+
+position:absolute;
+
+top:18px;
+
+left:18px;
+
+background:#408175;
+
+padding:8px 18px;
+
+border-radius:30px;
+
+font-size:13px;
+
+font-weight:600;
+
+color:#fff;
+
+}
+
+.project-content{
+
+padding:30px;
+
+}
+
+.project-icon{
+
+width:70px;
+
+height:70px;
+
+border-radius:50%;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+background:#2E4540;
+
+color:#B5B9F0;
+
+font-size:28px;
+
+margin-bottom:22px;
+
+}
+
+.project-content h3{
+
+font-size:27px;
+
+margin-bottom:15px;
+
+font-weight:700;
+
+}
+
+.project-content p{
+
+line-height:30px;
+
+color:#d7d7d7;
+
+margin-bottom:25px;
+
+}
+
+.project-meta{
+
+display:flex;
+
+justify-content:space-between;
+
+margin-bottom:25px;
+
+padding-top:20px;
+
+border-top:1px solid rgba(255,255,255,.08);
+
+}
+
+.project-meta div{
+
+text-align:center;
+
+}
+
+.project-meta h4{
+
+font-size:24px;
+
+color:#408175;
+
+}
+
+.project-meta span{
+
+font-size:14px;
+
+color:#bbb;
+
+}
+
+.read-btn{
+
+display:inline-flex;
+
+align-items:center;
+
+gap:10px;
+
+text-decoration:none;
+
+color:#B5B9F0;
+
+font-weight:600;
+
+transition:.35s;
+
+}
+
+.read-btn:hover{
+
+gap:18px;
+
+color:#fff;
+
+}
+
+/*=========================================
+IMPACT STRIP
+=========================================*/
+
+.impact-strip{
+
+margin-top:100px;
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+gap:25px;
+
+}
+
+.impact-box{
+
+background:#1b1b1b;
+
+padding:35px;
+
+border-radius:18px;
+
+text-align:center;
+
+transition:.4s;
+
+border:1px solid rgba(255,255,255,.08);
+
+}
+
+.impact-box:hover{
+
+background:#2E4540;
+
+transform:translateY(-8px);
+
+}
+
+.impact-box i{
+
+font-size:42px;
+
+margin-bottom:20px;
+
+color:#B5B9F0;
+
+}
+
+.impact-box h2{
+
+font-size:42px;
+
+color:#fff;
+
+margin-bottom:10px;
+
+}
+
+.impact-box p{
+
+color:#ddd;
+
+}
+
+/*=========================================
+HTML STARTS HERE
+=========================================*/
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<a href="index.html" class="logo">
+In<span>Amigos</span>
+</a>
+
+<nav>
+
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="projects.html">Projects</a>
+<a href="impact.html">Impact</a>
+<a href="volunteer.html">Volunteer</a>
+<a href="gallery.html">Gallery</a>
+<a href="contact.html">Contact</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h4>Creating Sustainable Change</h4>
+
+<h1>Our <span>Life-Changing</span> Projects</h1>
+
+<p>
+Every initiative at InAmigos Foundation is designed to empower lives,
+promote education, create employment opportunities, strengthen
+communities, and build a brighter future through compassion,
+innovation, and collective action.
+</p>
+
+<div class="hero-buttons">
+
+<a href="#projects" class="btn btn-primary">
+Explore Projects
+</a>
+
+<a href="volunteer.html" class="btn btn-outline">
+Become a Volunteer
+</a>
+
+</div>
+
+</div>
+
+<div class="scroll-down">
+
+<i class="fa-solid fa-angles-down"></i>
+
+</div>
+
+</section>
+
+<section id="projects" class="projects-section">
+
+<h2 class="section-title">
+Featured <span>Projects</span>
+</h2>
+
+<p class="section-subtitle">
+
+Every project focuses on solving real-world challenges through
+education, community development, environmental sustainability,
+skill enhancement, and social empowerment.
+
+</p>
+
+<div class="projects-grid">
+
+<!-- CARD 1 -->
+
+<div class="project-card">
+
+<div class="project-image">
+
+<img src="https://inamigosfoundation.org.in/public/storage/post/1738237965.jpg">
+
+<div class="project-badge">
+
+Education
+
+</div>
+
+</div>
+
+<div class="project-content">
+
+<div class="project-icon">
+
+<i class="fa-solid fa-graduation-cap"></i>
+
+</div>
+
+<h3>Project Vikas</h3>
+
+<p>
+
+Providing internships, career guidance,
+professional mentoring and skill development
+programs to prepare young minds for future
+employment opportunities.
+
+</p>
+
+<div class="project-meta">
+
+<div>
+
+<h4>1200+</h4>
+
+<span>Students</span>
+
+</div>
+
+<div>
+
+<h4>45+</h4>
+
+<span>Partners</span>
+
+</div>
+
+<div>
+
+<h4>100%</h4>
+
+<span>Commitment</span>
+
+</div>
+
+</div>
+
+<a href="#" class="read-btn">
+
+Learn More
+
+<i class="fa-solid fa-arrow-right"></i>
+
+</a>
+
+</div>
+
+</div>
+
+<!-- CARD 2 -->
+
+<div class="project-card">
+
+<div class="project-image">
+
+<img src="https://inamigosfoundation.org.in/public/storage/post/1738237826.jpg">
+
+<div class="project-badge">
+
+Community
+
+</div>
+
+</div>
+
+<div class="project-content">
+
+<div class="project-icon">
+
+<i class="fa-solid fa-hand-holding-heart"></i>
+
+</div>
+
+<h3>Community Empowerment</h3>
+
+<p>
+
+Creating awareness, supporting families,
+conducting health drives,
+and empowering communities through
+social initiatives and local partnerships.
+
+</p>
+
+<div class="project-meta">
+
+<div>
+
+<h4>85+</h4>
+
+<span>Villages</span>
+
+</div>
+
+<div>
+
+<h4>5000+</h4>
+
+<span>Lives</span>
+
+</div>
+
+<div>
+
+<h4>24/7</h4>
+
+<span>Support</span>
+
+</div>
+
+</div>
+
+<a href="#" class="read-btn">
+
+Learn More
+
+<i class="fa-solid fa-arrow-right"></i>
+
+</a>
+
+</div>
+
+</div>
+<!-- ===========================
+PROJECT CARD 3
+=========================== -->
+
+<div class="project-card">
+
+    <div class="project-image">
+        <img src="https://inamigosfoundation.org.in/public/storage/post/1738237965.jpg" alt="Volunteer Initiative">
+
+        <div class="project-badge">
+            Volunteer
+        </div>
+    </div>
+
+    <div class="project-content">
+
+        <div class="project-icon">
+            <i class="fa-solid fa-users"></i>
+        </div>
+
+        <h3>Volunteer Connect</h3>
+
+        <p>
+            Bringing passionate volunteers together to participate in
+            awareness campaigns, educational programs, healthcare drives,
+            environmental activities, and community service initiatives.
+        </p>
+
+        <div class="project-meta">
+
+            <div>
+                <h4>600+</h4>
+                <span>Volunteers</span>
+            </div>
+
+            <div>
+                <h4>180+</h4>
+                <span>Events</span>
+            </div>
+
+            <div>
+                <h4>30K+</h4>
+                <span>Hours</span>
+            </div>
+
+        </div>
+
+        <a href="#" class="read-btn">
+            Learn More
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+    </div>
+
+</div>
+
+
+<!-- ===========================
+PROJECT CARD 4
+=========================== -->
+
+<div class="project-card">
+
+    <div class="project-image">
+        <img src="https://inamigosfoundation.org.in/public/storage/post/1738237826.jpg" alt="Environment">
+
+        <div class="project-badge">
+            Environment
+        </div>
+    </div>
+
+    <div class="project-content">
+
+        <div class="project-icon">
+            <i class="fa-solid fa-seedling"></i>
+        </div>
+
+        <h3>Green Earth Mission</h3>
+
+        <p>
+            Promoting environmental sustainability through plantation
+            drives, cleanliness campaigns, water conservation, and
+            awareness programs for a cleaner tomorrow.
+        </p>
+
+        <div class="project-meta">
+
+            <div>
+                <h4>12K+</h4>
+                <span>Trees</span>
+            </div>
+
+            <div>
+                <h4>150+</h4>
+                <span>Campaigns</span>
+            </div>
+
+            <div>
+                <h4>20+</h4>
+                <span>Cities</span>
+            </div>
+
+        </div>
+
+        <a href="#" class="read-btn">
+            Learn More
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+    </div>
+
+</div>
+
+
+<!-- ===========================
+PROJECT CARD 5
+=========================== -->
+
+<div class="project-card">
+
+    <div class="project-image">
+        <img src="https://inamigosfoundation.org.in/public/storage/post/1738237965.jpg" alt="Healthcare">
+
+        <div class="project-badge">
+            Healthcare
+        </div>
+    </div>
+
+    <div class="project-content">
+
+        <div class="project-icon">
+            <i class="fa-solid fa-heart-pulse"></i>
+        </div>
+
+        <h3>Health & Wellness Drive</h3>
+
+        <p>
+            Organizing free medical camps, blood donation drives,
+            health awareness sessions, and preventive healthcare
+            programs for underserved communities.
+        </p>
+
+        <div class="project-meta">
+
+            <div>
+                <h4>18K+</h4>
+                <span>Beneficiaries</span>
+            </div>
+
+            <div>
+                <h4>250+</h4>
+                <span>Camps</span>
+            </div>
+
+            <div>
+                <h4>95%</h4>
+                <span>Reach</span>
+            </div>
+
+        </div>
+
+        <a href="#" class="read-btn">
+            Learn More
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+    </div>
+
+</div>
+
+
+<!-- ===========================
+PROJECT CARD 6
+=========================== -->
+
+<div class="project-card">
+
+    <div class="project-image">
+        <img src="https://inamigosfoundation.org.in/public/storage/post/1738237826.jpg" alt="Women Empowerment">
+
+        <div class="project-badge">
+            Women
+        </div>
+    </div>
+
+    <div class="project-content">
+
+        <div class="project-icon">
+            <i class="fa-solid fa-person-dress"></i>
+        </div>
+
+        <h3>Women Empowerment</h3>
+
+        <p>
+            Supporting women through vocational training,
+            entrepreneurship programs, financial literacy,
+            leadership workshops, and self-employment opportunities.
+        </p>
+
+        <div class="project-meta">
+
+            <div>
+                <h4>3200+</h4>
+                <span>Women</span>
+            </div>
+
+            <div>
+                <h4>70+</h4>
+                <span>Programs</span>
+            </div>
+
+            <div>
+                <h4>90%</h4>
+                <span>Success</span>
+            </div>
+
+        </div>
+
+        <a href="#" class="read-btn">
+            Learn More
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+    </div>
+
+</div>
+
+</div>
+
+
+<!-- ===========================
+IMPACT STRIP
+=========================== -->
+
+<div class="impact-strip">
+
+    <div class="impact-box">
+        <i class="fa-solid fa-users"></i>
+        <h2>50K+</h2>
+        <p>Lives Impacted</p>
+    </div>
+
+    <div class="impact-box">
+        <i class="fa-solid fa-school"></i>
+        <h2>120+</h2>
+        <p>Educational Programs</p>
+    </div>
+
+    <div class="impact-box">
+        <i class="fa-solid fa-earth-asia"></i>
+        <h2>40+</h2>
+        <p>Communities Served</p>
+    </div>
+
+    <div class="impact-box">
+        <i class="fa-solid fa-handshake-angle"></i>
+        <h2>600+</h2>
+        <p>Dedicated Volunteers</p>
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- ===========================
+CALL TO ACTION
+=========================== -->
+
+<section class="cta-section">
+
+    <div class="cta-box">
+
+        <h2>
+            Together We Can Create
+            A Better Tomorrow
+        </h2>
+
+        <p>
+            Every contribution, every volunteer, and every supporter
+            helps us transform lives. Join InAmigos Foundation and
+            become a part of meaningful change that reaches thousands
+            of people across communities.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="volunteer.html" class="btn btn-primary">
+                Become a Volunteer
+            </a>
+
+            <a href="contact.html" class="btn btn-outline">
+                Contact Us
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+<style>
+
+/*==============================
+CTA SECTION
+==============================*/
+
+.cta-section{
+    padding:100px 8%;
+    background:linear-gradient(135deg,#2E4540,#408175);
+    position:relative;
+    overflow:hidden;
+}
+
+.cta-section::before{
+    content:'';
+    position:absolute;
+    width:350px;
+    height:350px;
+    background:rgba(181,185,240,.08);
+    border-radius:50%;
+    top:-120px;
+    right:-120px;
+}
+
+.cta-section::after{
+    content:'';
+    position:absolute;
+    width:260px;
+    height:260px;
+    background:rgba(255,255,255,.05);
+    border-radius:50%;
+    bottom:-80px;
+    left:-80px;
+}
+
+.cta-box{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+    position:relative;
+    z-index:2;
+}
+
+.cta-box h2{
+    font-size:48px;
+    margin-bottom:20px;
+    color:#fff;
+}
+
+.cta-box p{
+    color:#f5f5f5;
+    line-height:32px;
+    margin-bottom:40px;
+    font-size:18px;
+}
+
+/*==============================
+FOOTER
+==============================*/
+
+footer{
+    background:#0B0909;
+    padding:70px 8% 25px;
+}
+
+.footer-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:40px;
+}
+
+.footer-col h3{
+    color:#B5B9F0;
+    margin-bottom:20px;
+    font-size:24px;
+}
+
+.footer-col p,
+.footer-col li{
+    color:#cfcfcf;
+    line-height:30px;
+    list-style:none;
+}
+
+.footer-col ul{
+    padding:0;
+}
+
+.footer-col a{
+    color:#cfcfcf;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.footer-col a:hover{
+    color:#B5B9F0;
+}
+
+.social-icons{
+    display:flex;
+    gap:15px;
+    margin-top:20px;
+}
+
+.social-icons a{
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    background:#2E4540;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:#fff;
+    text-decoration:none;
+    transition:.35s;
+}
+
+.social-icons a:hover{
+    background:#408175;
+    transform:translateY(-5px);
+}
+
+.footer-bottom{
+    margin-top:50px;
+    padding-top:25px;
+    border-top:1px solid rgba(255,255,255,.08);
+    text-align:center;
+    color:#aaa;
+}
+
+/*==============================
+SCROLL ANIMATION
+==============================*/
+
+.reveal{
+    opacity:0;
+    transform:translateY(60px);
+    transition:1s ease;
+}
+
+.reveal.active{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/*==============================
+RESPONSIVE
+==============================*/
+
+@media(max-width:991px){
+
+header{
+    padding:18px 5%;
+}
+
+nav{
+    display:none;
+}
+
+.hero-content h1{
+    font-size:48px;
+}
+
+.section-title{
+    font-size:36px;
+}
+
+.cta-box h2{
+    font-size:34px;
+}
+
+}
+
+@media(max-width:600px){
+
+.hero-content h1{
+    font-size:38px;
+}
+
+.hero-content p{
+    font-size:16px;
+    line-height:28px;
+}
+
+.section-title{
+    font-size:30px;
+}
+
+}
+
+</style>
+
+<!--============================
+FOOTER
+=============================-->
+
+<footer>
+
+<div class="footer-grid">
+
+<div class="footer-col">
+
+<h3>InAmigos Foundation</h3>
+
+<p>
+Building stronger communities through education,
+healthcare, sustainability, volunteering,
+and social empowerment.
+</p>
+
+<div class="social-icons">
+
+<a href="#"><i class="fab fa-facebook-f"></i></a>
+
+<a href="#"><i class="fab fa-instagram"></i></a>
+
+<a href="#"><i class="fab fa-linkedin-in"></i></a>
+
+<a href="#"><i class="fab fa-youtube"></i></a>
+
+</div>
+
+</div>
+
+<div class="footer-col">
+
+<h3>Quick Links</h3>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="about.html">About</a></li>
+
+<li><a href="projects.html">Projects</a></li>
+
+<li><a href="impact.html">Impact</a></li>
+
+<li><a href="gallery.html">Gallery</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</div>
+
+<div class="footer-col">
+
+<h3>Our Mission</h3>
+
+<p>
+To empower every individual with opportunities,
+education, compassion, and sustainable development
+for creating a better future.
+</p>
+
+</div>
+
+<div class="footer-col">
+
+<h3>Contact</h3>
+
+<p>
+
+<i class="fa-solid fa-location-dot"></i>
+&nbsp; Andhra Pradesh, India
+
+</p>
+
+<p>
+
+<i class="fa-solid fa-envelope"></i>
+&nbsp; info@inamigosfoundation.org.in
+
+</p>
+
+<p>
+
+<i class="fa-solid fa-phone"></i>
+&nbsp; +91 XXXXX XXXXX
+
+</p>
+
+</div>
+
+</div>
+
+<div class="footer-bottom">
+
+© 2026 InAmigos Foundation. All Rights Reserved.<br><br>
+
+Designed with ❤️ for Social Impact.
+
+</div>
+
+</footer>
+
+<!--============================
+JAVASCRIPT
+=============================-->
+
+<script>
+
+/* Reveal Animation */
+
+const reveals=document.querySelectorAll("section,.project-card,.impact-box");
+
+window.addEventListener("scroll",()=>{
+
+reveals.forEach(el=>{
+
+const top=el.getBoundingClientRect().top;
+
+if(top<window.innerHeight-120){
+
+el.classList.add("active");
+
+}
+
+});
+
+});
+
+/* Counter Animation */
+
+const counters=document.querySelectorAll(".impact-box h2");
+
+let started=false;
+
+window.addEventListener("scroll",()=>{
+
+const impact=document.querySelector(".impact-strip");
+
+if(!impact || started) return;
+
+if(impact.getBoundingClientRect().top<window.innerHeight-120){
+
+started=true;
+
+counters.forEach(counter=>{
+
+const target=parseInt(counter.innerText);
+
+let count=0;
+
+const speed=Math.max(15,Math.floor(target/100));
+
+const update=()=>{
+
+count+=speed;
+
+if(count>=target){
+
+counter.innerText=target+"+";
+}
+else{
+
+counter.innerText=count+"+";
+requestAnimationFrame(update);
+
+}
+
+};
+
+update();
+
+});
+
+}
+
+});
+
+/* Navbar Background */
+
+window.addEventListener("scroll",()=>{
+
+const header=document.querySelector("header");
+
+if(window.scrollY>60){
+
+header.style.background="rgba(11,9,9,.92)";
+}
+else{
+
+header.style.background="rgba(11,9,9,.55)";
+
+}
+
+});
+
+</script>
+
+</body>
+</html>

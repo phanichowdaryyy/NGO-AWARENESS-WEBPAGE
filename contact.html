@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us | InAmigos Foundation</title>
+<link rel="stylesheet" href="contact.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0B0909;
+color:#B5B9F0;
+}
+
+/* HERO */
+
+.hero{
+
+height:100vh;
+
+background:
+linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+url("https://inamigosfoundation.org.in/public/storage/gallery/1738054440.jpg");
+
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:40px;
+}
+
+.hero-content{
+
+width:1200px;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:60px;
+align-items:center;
+}
+
+/* LEFT */
+
+.info{
+
+color:white;
+}
+
+.info h1{
+
+font-size:42px;
+margin-bottom:18px;
+font-weight:600;
+color:#B5B9F0;
+
+}
+
+.info p{
+
+font-size:15px;
+line-height:1.8;
+margin-bottom:30px;
+color:#d7d9ff;
+
+}
+
+.contact-card{
+
+display:flex;
+align-items:flex-start;
+gap:18px;
+margin-bottom:20px;
+padding:18px;
+border-radius:18px;
+
+background:#2E4540;
+
+border:1px solid #408175;
+
+box-shadow:0 10px 25px rgba(0,0,0,.25);
+
+transition:.3s;
+
+}
+.contact-card:hover{
+
+background:#408175;
+transform:translateY(-6px);
+
+}
+
+.contact-card i{
+
+font-size:28px;
+color:#B5B9F0;
+width:40px;
+}
+
+/* FORM */
+
+.form-box{
+
+background:#2E4540;
+
+padding:35px;
+
+border-radius:25px;
+
+border:1px solid #408175;
+
+box-shadow:0 15px 35px rgba(0,0,0,.35);
+
+}
+
+.form-box h2{
+
+text-align:center;
+color:#B5B9F0;
+margin-bottom:20px;
+font-size:26px;
+
+}
+
+.input-group{
+
+margin-bottom:18px;
+}
+
+.input-group input,
+.input-group textarea{
+
+width:100%;
+padding:15px 18px;
+
+border:1px solid #408175;
+
+outline:none;
+
+border-radius:40px;
+
+font-size:14px;
+
+background:#0B0909;
+
+color:#B5B9F0;
+
+}
+textarea{
+
+height:140px;
+resize:none;
+border-radius:25px!important;
+}
+
+.buttons{
+
+display:flex;
+gap:15px;
+}
+
+button{
+
+flex:1;
+padding:15px;
+border:none;
+border-radius:50px;
+cursor:pointer;
+font-size:16px;
+font-weight:600;
+transition:.3s;
+}
+
+.send{
+
+background:#408175;
+color:white;
+}
+
+.send:hover{
+
+background:#2E4540;
+}
+
+.reset{
+
+background:#B5B9F0;
+}
+
+.reset:hover{
+
+background:#8d94db;
+}
+
+/* WHY */
+
+.why{
+
+padding:90px 8%;
+background:#0B0909;
+
+}
+
+.why h2{
+
+text-align:center;
+font-size:34px;
+color:#B5B9F0;
+margin-bottom:50px;
+
+}
+
+.cards{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:30px;
+}
+
+.card{
+
+background:#2E4540;
+
+padding:30px;
+
+border-radius:20px;
+
+text-align:center;
+
+border:1px solid #408175;
+
+box-shadow:0 12px 30px rgba(0,0,0,.30);
+
+transition:.4s;
+
+}
+
+.card:hover{
+
+background:#408175;
+transform:translateY(-10px);
+
+}
+.card i{
+
+font-size:55px;
+margin-bottom:20px;
+color:#408175;
+}
+
+.card h3{
+
+margin-bottom:12px;
+font-size:20px;
+color:#B5B9F0;
+
+}
+
+.card p{
+
+font-size:14px;
+color:#d7d9ff;
+line-height:1.8;
+
+}
+
+footer{
+
+background:#2E4540;
+color:#B5B9F0;
+text-align:center;
+padding:22px;
+font-size:14px;
+
+}
+
+@media(max-width:950px){
+
+.hero{
+
+height:auto;
+padding:70px 20px;
+}
+
+.hero-content{
+
+grid-template-columns:1fr;
+}
+
+.info{
+
+text-align:center;
+}
+
+.info h1{
+
+font-size:40px;
+}
+
+}
+
+</style>
+
+</head>
+<body>
+ 
+
+<section class="hero">
+
+<div class="hero-content">
+
+<div class="info">
+
+<h1>Get in Touch</h1>
+
+<p>
+Together we can create a better future.
+Reach out to InAmigos Foundation to volunteer,
+partner with us, or support our mission of creating
+positive social impact.
+</p>
+
+<div class="contact-card">
+<i class="fas fa-envelope"></i>
+<div>
+<h3>Email</h3>
+<p>support@inamigosfoundation.org.in</p>
+</div>
+</div>
+
+<div class="contact-card">
+<i class="fas fa-phone"></i>
+<div>
+<h3>Phone</h3>
+<p>+91 626 730 9902</p>
+</div>
+</div>
+
+<div class="contact-card">
+<i class="fas fa-location-dot"></i>
+<div>
+<h3>Address</h3>
+<p>
+Ward No. 5, Gram Post, Sipat Ujwal Nagar,
+Bilaspur, Chhattisgarh - 495555
+</p>
+</div>
+</div>
+
+</div>
+
+<div class="form-box">
+
+<h2>Contact Form</h2>
+
+<form>
+
+<div class="input-group">
+<input type="text" placeholder="Full Name" required>
+</div>
+
+<div class="input-group">
+<input type="email" placeholder="Email Address" required>
+</div>
+
+<div class="input-group">
+<input type="tel" placeholder="Phone Number" required>
+</div>
+
+<div class="input-group">
+<input type="text" placeholder="Subject">
+</div>
+
+<div class="input-group">
+<textarea placeholder="Message"></textarea>
+</div>
+
+<div class="buttons">
+
+<button class="send">
+<i class="fas fa-paper-plane"></i>
+Send Message
+</button>
+
+<button type="reset" class="reset">
+Reset
+</button>
+
+</div>
+
+</form>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="why">
+
+<h2>❤️ Why Contact Us?</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<i class="fas fa-hands-helping"></i>
+
+<h3>Volunteer With Us</h3>
+
+<p>
+Join our mission to make a positive impact and become
+part of a compassionate community working for change.
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fas fa-heart"></i>
+
+<h3>Donate</h3>
+
+<p>
+Support education, healthcare and community development
+through your valuable contribution.
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fas fa-handshake"></i>
+
+<h3>Partnerships</h3>
+
+<p>
+Collaborate with us for CSR activities, awareness
+campaigns and meaningful social initiatives.
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fas fa-bullhorn"></i>
+
+<h3>Awareness Programs</h3>
+
+<p>
+Invite us to schools, colleges and organizations
+to spread awareness and inspire positive action.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<footer class="footer">
+
+    <h2>Follow Us❤️</h2>
+
+    <p>
+        Stay connected with us and witness stories of hope,
+        transformation, and community impact.
+    </p>
+
+    <div class="social-icons">
+
+        <a href="https://instagram.com/inamigos?utm_medium=copy_link" target="_blank">
+            <i class="fab fa-instagram"></i>
+        </a>
+
+        <a href="https://www.facebook.com/109800320841732/posts/289306342891128/" target="_blank">
+            <i class="fab fa-facebook"></i>
+        </a>
+
+        <a href="https://www.linkedin.com/company/inamigos-foundation" target="_blank">
+            <i class="fab fa-linkedin"></i>
+        </a>
+
+        <a href="https://twitter.com/InamigosF?s=08" target="_blank">
+            <i class="fab fa-x-twitter"></i>
+        </a>
+
+        <a href="https://youtube.com/@inamigosfoundation?feature=shared" target="_blank">
+            <i class="fab fa-youtube"></i>
+        </a>
+
+    </div>
+
+    <p class="copyright">
+        © 2026 InAmigos Foundation. Together We Can Create Lasting Change.
+    </p>
+
+</footer>
+</body>
+</html>
